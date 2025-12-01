@@ -1,0 +1,9 @@
+1.TwoWay dla kontrolek wejściowych  i OneWay dla wyświetlających jest to automatyczne
+2.Bo totalprice zależy od Price i Quantity a sama wartość nie ma setteru. To daje ui info ze cos się zmieniło i powiino oblizyc ponownie
+3.uzytkownik wpisuje nowa wartość
+Setter price odpala się z nowa wartocia
+onpropertychanged się wykona i odsiewy pole ceny
+ui odswiezy label pokazujący sume
+pokaze się nowa wartość total price
+4.Nie
+to własciwosc wyliczana
